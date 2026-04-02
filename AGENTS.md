@@ -13,7 +13,7 @@ Go REST API for tweets/posts using Gin framework, MySQL, and JWT authentication.
 ## Build & Run
 
 ```bash
-go build ./cmd/                # Build binary
+go build -o go-tweets ./cmd/   # Build binary (use -o to avoid dir conflict)
 go run ./cmd/main.go           # Run dev server (requires .env with MySQL config)
 ```
 
@@ -43,6 +43,19 @@ goimports -w .                       # Format + organize imports (if installed)
 ```
 
 If `golangci-lint` is installed: `golangci-lint run ./...`
+
+## Swagger / API Docs
+
+API documentation is auto-generated using [swaggo/swag](https://github.com/swaggo/swag). Swagger UI is served at `/swagger/index.html`.
+
+```bash
+~/go/bin/swag init -g cmd/main.go -o docs   # Regenerate docs after changing annotations
+```
+
+- Annotations live as comments above each handler function (e.g. `// @Summary`, `// @Router`)
+- DTO structs in `internal/dto/` get schema definitions via `// Description` comments
+- Generated files: `docs/docs.go`, `docs/swagger.json`, `docs/swagger.yaml`
+- Use `dto.MessageResponse` (not `gin.H`) in swagger `@Success`/`@Failure` annotations
 
 ## Code Style
 

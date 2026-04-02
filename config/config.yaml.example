@@ -1,0 +1,35 @@
+mysql:
+  default:
+    host: "127.0.0.1"
+    port: "3306"
+    user: "root"
+    password: "your_password"
+    database: "your_database"
+    charset: "utf8mb4"
+  order:
+    host: "127.0.0.1"
+    port: "3306"
+    user: "root"
+    password: "your_password"
+    database: "your_database"
+    charset: "utf8mb4"
+
+redis:
+  host: "127.0.0.1"
+  port: "6379"
+  password: ""
+  database: 0
+
+postgresql:
+  host: "localhost"
+  port: "5432"
+  user: "postgres"
+  password: "your_password"
+  database: "gotweets"
+
+storage:
+  endpoint: "your_s3_host:9000"
+  access_key: "your_access_key"
+  secret_key: "your_secret_key"
+  bucket: "your_bucket"
+  use_ssl: false

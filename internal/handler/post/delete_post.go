@@ -7,6 +7,18 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
+// DeletePost godoc
+// @Summary      Delete a tweet
+// @Description  Soft-delete a tweet/post owned by the authenticated user
+// @Tags         tweets
+// @Accept       json
+// @Produce      json
+// @Security     ApiKeyAuth
+// @Param        post_id path int true "Post ID"
+// @Success      200 {object} dto.MessageResponse
+// @Failure      401 {object} dto.MessageResponse
+// @Failure      500 {object} dto.MessageResponse
+// @Router       /tweets/{post_id}/delete [delete]
 func (h *Handler) DeletePost(c *gin.Context) {
 	var (
 		ctx       = c.Request.Context()

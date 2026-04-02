@@ -1,0 +1,16 @@
+# IDE
+.idea/
+.vscode/
+
+# 系统文件
+.DS_Store
+
+# 编译产物
+go-tweets
+*.exe
+
+# 日志
+logs/
+
+# 配置文件（含敏感信息）
+config/config.yaml

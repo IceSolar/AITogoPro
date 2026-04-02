@@ -1,0 +1,315 @@
+- generic [ref=e40]:
+  - menubar [ref=e42]:
+    - menuitem "Dashboard" [ref=e43] [cursor=pointer]:
+      - img [ref=e45]
+      - generic [ref=e49]: Dashboard
+    - menuitem "Posts" [active] [ref=e50] [cursor=pointer]:
+      - img [ref=e52]
+      - generic [ref=e54]: Posts
+    - menuitem "Image Upload" [ref=e55] [cursor=pointer]:
+      - img [ref=e57]
+      - generic [ref=e60]: Image Upload
+  - generic [ref=e61]:
+    - generic [ref=e62]:
+      - heading "goTweets Admin" [level=3] [ref=e64]
+      - button "Admin" [ref=e67] [cursor=pointer]:
+        - img [ref=e69]
+        - generic [ref=e71]: Admin
+        - img [ref=e73]
+    - generic [ref=e138]:
+      - generic [ref=e139]:
+        - heading "Post Management" [level=2] [ref=e140]
+        - button "Create Post" [ref=e141] [cursor=pointer]:
+          - generic [ref=e142]:
+            - img [ref=e144]
+            - text: Create Post
+      - generic [ref=e147]:
+        - generic [ref=e149]:
+          - table [ref=e151]:
+            - rowgroup [ref=e159]:
+              - row "ID Title Author Likes Created At Actions" [ref=e160]:
+                - columnheader "ID" [ref=e161]:
+                  - generic [ref=e162]: ID
+                - columnheader "Title" [ref=e163]:
+                  - generic [ref=e164]: Title
+                - columnheader "Author" [ref=e165]:
+                  - generic [ref=e166]: Author
+                - columnheader "Likes" [ref=e167]:
+                  - generic [ref=e168]: Likes
+                - columnheader "Created At" [ref=e169]:
+                  - generic [ref=e170]: Created At
+                - columnheader "Actions" [ref=e171]:
+                  - generic [ref=e172]: Actions
+          - table [ref=e177]:
+            - rowgroup [ref=e185]:
+              - row "47 测试标题_838cc61a lio2 0 2026/3/30 15:23:52 View Edit Delete" [ref=e186]:
+                - cell "47" [ref=e187]:
+                  - generic [ref=e188]: "47"
+                - cell "测试标题_838cc61a" [ref=e189]:
+                  - generic [ref=e190]: 测试标题_838cc61a
+                - cell "lio2" [ref=e191]:
+                  - generic [ref=e192]: lio2
+                - cell "0" [ref=e193]:
+                  - generic [ref=e194]: "0"
+                - cell "2026/3/30 15:23:52" [ref=e195]:
+                  - generic [ref=e196]: 2026/3/30 15:23:52
+                - cell "View Edit Delete" [ref=e197]:
+                  - generic [ref=e198]:
+                    - button "View" [ref=e199] [cursor=pointer]:
+                      - generic [ref=e200]:
+                        - img [ref=e202]
+                        - text: View
+                    - button "Edit" [ref=e204] [cursor=pointer]:
+                      - generic [ref=e205]:
+                        - img [ref=e207]
+                        - text: Edit
+                    - button "Delete" [ref=e210] [cursor=pointer]:
+                      - generic [ref=e211]:
+                        - img [ref=e213]
+                        - text: Delete
+              - row "43 用户B的推文_39f3f2f4 user_B_test 0 2026/3/30 11:53:48 View Edit Delete" [ref=e215]:
+                - cell "43" [ref=e216]:
+                  - generic [ref=e217]: "43"
+                - cell "用户B的推文_39f3f2f4" [ref=e218]:
+                  - generic [ref=e219]: 用户B的推文_39f3f2f4
+                - cell "user_B_test" [ref=e220]:
+                  - generic [ref=e221]: user_B_test
+                - cell "0" [ref=e222]:
+                  - generic [ref=e223]: "0"
+                - cell "2026/3/30 11:53:48" [ref=e224]:
+                  - generic [ref=e225]: 2026/3/30 11:53:48
+                - cell "View Edit Delete" [ref=e226]:
+                  - generic [ref=e227]:
+                    - button "View" [ref=e228] [cursor=pointer]:
+                      - generic [ref=e229]:
+                        - img [ref=e231]
+                        - text: View
+                    - button "Edit" [ref=e233] [cursor=pointer]:
+                      - generic [ref=e234]:
+                        - img [ref=e236]
+                        - text: Edit
+                    - button "Delete" [ref=e239] [cursor=pointer]:
+                      - generic [ref=e240]:
+                        - img [ref=e242]
+                        - text: Delete
+              - row "42 用户A的推文_e948d9b8 user_A_test 0 2026/3/30 11:53:48 View Edit Delete" [ref=e244]:
+                - cell "42" [ref=e245]:
+                  - generic [ref=e246]: "42"
+                - cell "用户A的推文_e948d9b8" [ref=e247]:
+                  - generic [ref=e248]: 用户A的推文_e948d9b8
+                - cell "user_A_test" [ref=e249]:
+                  - generic [ref=e250]: user_A_test
+                - cell "0" [ref=e251]:
+                  - generic [ref=e252]: "0"
+                - cell "2026/3/30 11:53:48" [ref=e253]:
+                  - generic [ref=e254]: 2026/3/30 11:53:48
+                - cell "View Edit Delete" [ref=e255]:
+                  - generic [ref=e256]:
+                    - button "View" [ref=e257] [cursor=pointer]:
+                      - generic [ref=e258]:
+                        - img [ref=e260]
+                        - text: View
+                    - button "Edit" [ref=e262] [cursor=pointer]:
+                      - generic [ref=e263]:
+                        - img [ref=e265]
+                        - text: Edit
+                    - button "Delete" [ref=e268] [cursor=pointer]:
+                      - generic [ref=e269]:
+                        - img [ref=e271]
+                        - text: Delete
+              - row "39 用户A的推文_85af406f user_A_test 0 2026/3/30 11:52:27 View Edit Delete" [ref=e273]:
+                - cell "39" [ref=e274]:
+                  - generic [ref=e275]: "39"
+                - cell "用户A的推文_85af406f" [ref=e276]:
+                  - generic [ref=e277]: 用户A的推文_85af406f
+                - cell "user_A_test" [ref=e278]:
+                  - generic [ref=e279]: user_A_test
+                - cell "0" [ref=e280]:
+                  - generic [ref=e281]: "0"
+                - cell "2026/3/30 11:52:27" [ref=e282]:
+                  - generic [ref=e283]: 2026/3/30 11:52:27
+                - cell "View Edit Delete" [ref=e284]:
+                  - generic [ref=e285]:
+                    - button "View" [ref=e286] [cursor=pointer]:
+                      - generic [ref=e287]:
+                        - img [ref=e289]
+                        - text: View
+                    - button "Edit" [ref=e291] [cursor=pointer]:
+                      - generic [ref=e292]:
+                        - img [ref=e294]
+                        - text: Edit
+                    - button "Delete" [ref=e297] [cursor=pointer]:
+                      - generic [ref=e298]:
+                        - img [ref=e300]
+                        - text: Delete
+              - row "40 用户B的推文_2af4f55d user_B_test 0 2026/3/30 11:52:27 View Edit Delete" [ref=e302]:
+                - cell "40" [ref=e303]:
+                  - generic [ref=e304]: "40"
+                - cell "用户B的推文_2af4f55d" [ref=e305]:
+                  - generic [ref=e306]: 用户B的推文_2af4f55d
+                - cell "user_B_test" [ref=e307]:
+                  - generic [ref=e308]: user_B_test
+                - cell "0" [ref=e309]:
+                  - generic [ref=e310]: "0"
+                - cell "2026/3/30 11:52:27" [ref=e311]:
+                  - generic [ref=e312]: 2026/3/30 11:52:27
+                - cell "View Edit Delete" [ref=e313]:
+                  - generic [ref=e314]:
+                    - button "View" [ref=e315] [cursor=pointer]:
+                      - generic [ref=e316]:
+                        - img [ref=e318]
+                        - text: View
+                    - button "Edit" [ref=e320] [cursor=pointer]:
+                      - generic [ref=e321]:
+                        - img [ref=e323]
+                        - text: Edit
+                    - button "Delete" [ref=e326] [cursor=pointer]:
+                      - generic [ref=e327]:
+                        - img [ref=e329]
+                        - text: Delete
+              - row "36 用户A的推文_7808dab9 user_A_test 0 2026/3/30 11:50:15 View Edit Delete" [ref=e331]:
+                - cell "36" [ref=e332]:
+                  - generic [ref=e333]: "36"
+                - cell "用户A的推文_7808dab9" [ref=e334]:
+                  - generic [ref=e335]: 用户A的推文_7808dab9
+                - cell "user_A_test" [ref=e336]:
+                  - generic [ref=e337]: user_A_test
+                - cell "0" [ref=e338]:
+                  - generic [ref=e339]: "0"
+                - cell "2026/3/30 11:50:15" [ref=e340]:
+                  - generic [ref=e341]: 2026/3/30 11:50:15
+                - cell "View Edit Delete" [ref=e342]:
+                  - generic [ref=e343]:
+                    - button "View" [ref=e344] [cursor=pointer]:
+                      - generic [ref=e345]:
+                        - img [ref=e347]
+                        - text: View
+                    - button "Edit" [ref=e349] [cursor=pointer]:
+                      - generic [ref=e350]:
+                        - img [ref=e352]
+                        - text: Edit
+                    - button "Delete" [ref=e355] [cursor=pointer]:
+                      - generic [ref=e356]:
+                        - img [ref=e358]
+                        - text: Delete
+              - row "37 用户B的推文_89fc62a2 user_B_test 0 2026/3/30 11:50:15 View Edit Delete" [ref=e360]:
+                - cell "37" [ref=e361]:
+                  - generic [ref=e362]: "37"
+                - cell "用户B的推文_89fc62a2" [ref=e363]:
+                  - generic [ref=e364]: 用户B的推文_89fc62a2
+                - cell "user_B_test" [ref=e365]:
+                  - generic [ref=e366]: user_B_test
+                - cell "0" [ref=e367]:
+                  - generic [ref=e368]: "0"
+                - cell "2026/3/30 11:50:15" [ref=e369]:
+                  - generic [ref=e370]: 2026/3/30 11:50:15
+                - cell "View Edit Delete" [ref=e371]:
+                  - generic [ref=e372]:
+                    - button "View" [ref=e373] [cursor=pointer]:
+                      - generic [ref=e374]:
+                        - img [ref=e376]
+                        - text: View
+                    - button "Edit" [ref=e378] [cursor=pointer]:
+                      - generic [ref=e379]:
+                        - img [ref=e381]
+                        - text: Edit
+                    - button "Delete" [ref=e384] [cursor=pointer]:
+                      - generic [ref=e385]:
+                        - img [ref=e387]
+                        - text: Delete
+              - row "34 用户B的推文_0c7f16ff user_B_test 0 2026/3/30 11:46:20 View Edit Delete" [ref=e389]:
+                - cell "34" [ref=e390]:
+                  - generic [ref=e391]: "34"
+                - cell "用户B的推文_0c7f16ff" [ref=e392]:
+                  - generic [ref=e393]: 用户B的推文_0c7f16ff
+                - cell "user_B_test" [ref=e394]:
+                  - generic [ref=e395]: user_B_test
+                - cell "0" [ref=e396]:
+                  - generic [ref=e397]: "0"
+                - cell "2026/3/30 11:46:20" [ref=e398]:
+                  - generic [ref=e399]: 2026/3/30 11:46:20
+                - cell "View Edit Delete" [ref=e400]:
+                  - generic [ref=e401]:
+                    - button "View" [ref=e402] [cursor=pointer]:
+                      - generic [ref=e403]:
+                        - img [ref=e405]
+                        - text: View
+                    - button "Edit" [ref=e407] [cursor=pointer]:
+                      - generic [ref=e408]:
+                        - img [ref=e410]
+                        - text: Edit
+                    - button "Delete" [ref=e413] [cursor=pointer]:
+                      - generic [ref=e414]:
+                        - img [ref=e416]
+                        - text: Delete
+              - row "33 用户A的推文_924bce22 user_A_test 0 2026/3/30 11:46:20 View Edit Delete" [ref=e418]:
+                - cell "33" [ref=e419]:
+                  - generic [ref=e420]: "33"
+                - cell "用户A的推文_924bce22" [ref=e421]:
+                  - generic [ref=e422]: 用户A的推文_924bce22
+                - cell "user_A_test" [ref=e423]:
+                  - generic [ref=e424]: user_A_test
+                - cell "0" [ref=e425]:
+                  - generic [ref=e426]: "0"
+                - cell "2026/3/30 11:46:20" [ref=e427]:
+                  - generic [ref=e428]: 2026/3/30 11:46:20
+                - cell "View Edit Delete" [ref=e429]:
+                  - generic [ref=e430]:
+                    - button "View" [ref=e431] [cursor=pointer]:
+                      - generic [ref=e432]:
+                        - img [ref=e434]
+                        - text: View
+                    - button "Edit" [ref=e436] [cursor=pointer]:
+                      - generic [ref=e437]:
+                        - img [ref=e439]
+                        - text: Edit
+                    - button "Delete" [ref=e442] [cursor=pointer]:
+                      - generic [ref=e443]:
+                        - img [ref=e445]
+                        - text: Delete
+              - row "30 用户A的推文_ea075d3b user_A_test 0 2026/3/30 11:43:38 View Edit Delete" [ref=e447]:
+                - cell "30" [ref=e448]:
+                  - generic [ref=e449]: "30"
+                - cell "用户A的推文_ea075d3b" [ref=e450]:
+                  - generic [ref=e451]: 用户A的推文_ea075d3b
+                - cell "user_A_test" [ref=e452]:
+                  - generic [ref=e453]: user_A_test
+                - cell "0" [ref=e454]:
+                  - generic [ref=e455]: "0"
+                - cell "2026/3/30 11:43:38" [ref=e456]:
+                  - generic [ref=e457]: 2026/3/30 11:43:38
+                - cell "View Edit Delete" [ref=e458]:
+                  - generic [ref=e459]:
+                    - button "View" [ref=e460] [cursor=pointer]:
+                      - generic [ref=e461]:
+                        - img [ref=e463]
+                        - text: View
+                    - button "Edit" [ref=e465] [cursor=pointer]:
+                      - generic [ref=e466]:
+                        - img [ref=e468]
+                        - text: Edit
+                    - button "Delete" [ref=e471] [cursor=pointer]:
+                      - generic [ref=e472]:
+                        - img [ref=e474]
+                        - text: Delete
+        - generic [ref=e477]:
+          - generic [ref=e478]: Total 40
+          - generic [ref=e481] [cursor=pointer]:
+            - generic:
+              - combobox [ref=e483]
+              - generic [ref=e484]: 10/page
+            - img [ref=e487]
+          - button "Go to previous page" [disabled] [ref=e489]:
+            - generic:
+              - img
+          - list [ref=e490]:
+            - listitem "page 1" [ref=e491]: "1"
+            - listitem "page 2" [ref=e492] [cursor=pointer]: "2"
+            - listitem "page 3" [ref=e493] [cursor=pointer]: "3"
+            - listitem "page 4" [ref=e494] [cursor=pointer]: "4"
+          - button "Go to next page" [ref=e495] [cursor=pointer]:
+            - generic:
+              - img
+          - generic [ref=e496]:
+            - generic [ref=e497]: Go to
+            - spinbutton "Page" [ref=e500]: "1"

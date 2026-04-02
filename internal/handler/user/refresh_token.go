@@ -7,6 +7,18 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
+// RefreshToken godoc
+// @Summary      Refresh access token
+// @Description  Exchange a valid refresh token for a new JWT and refresh token
+// @Tags         auth
+// @Accept       json
+// @Produce      json
+// @Param        Authorization header string true "Access token (can be expired)"
+// @Param        request body dto.RefreshTokenRequest true "Refresh token request"
+// @Success      200 {object} dto.RefreshTokenResponse
+// @Failure      400 {object} dto.MessageResponse
+// @Failure      401 {object} dto.MessageResponse
+// @Router       /auth/refresh [post]
 func (h *Handler) RefreshToken(c *gin.Context) {
 	var (
 		ctx = c.Request.Context()

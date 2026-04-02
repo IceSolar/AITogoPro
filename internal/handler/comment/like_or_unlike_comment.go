@@ -7,6 +7,19 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
+// LikeOrUnlikeComment godoc
+// @Summary      Like or unlike a comment
+// @Description  Toggle like on a comment for the authenticated user
+// @Tags         comments
+// @Accept       json
+// @Produce      json
+// @Security     ApiKeyAuth
+// @Param        request body dto.CommentLikeOrDislikeReq true "Comment ID to like/unlike"
+// @Success      200 {object} dto.MessageResponse
+// @Failure      400 {object} dto.MessageResponse
+// @Failure      401 {object} dto.MessageResponse
+// @Failure      500 {object} dto.MessageResponse
+// @Router       /comment/action [post]
 func (h *Handler) LikeOrUnlikeComment(c *gin.Context) {
 	var (
 		ctx = c.Request.Context()

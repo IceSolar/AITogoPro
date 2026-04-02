@@ -1,0 +1,43 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e40]:
+    - menubar [ref=e42]:
+      - menuitem "Dashboard" [ref=e43] [cursor=pointer]:
+        - img [ref=e45]
+        - generic [ref=e49]: Dashboard
+      - menuitem "Posts" [ref=e50] [cursor=pointer]:
+        - img [ref=e52]
+        - generic [ref=e54]: Posts
+      - menuitem "Image Upload" [ref=e55] [cursor=pointer]:
+        - img [ref=e57]
+        - generic [ref=e60]: Image Upload
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - heading "goTweets Admin" [level=3] [ref=e64]
+        - button "Admin" [ref=e67] [cursor=pointer]:
+          - img [ref=e69]
+          - generic [ref=e71]: Admin
+          - img [ref=e73]
+      - generic [ref=e502]:
+        - generic [ref=e503]: Edit Post
+        - generic [ref=e505]:
+          - generic [ref=e506]:
+            - generic [ref=e507]: "* Title"
+            - textbox "* Title" [ref=e511]:
+              - /placeholder: Enter post title
+              - text: 修改后的标题_测试编辑功能
+          - generic [ref=e512]:
+            - generic [ref=e513]: "* Content"
+            - textbox "* Content" [ref=e516]:
+              - /placeholder: Enter post content
+              - text: 修改后的内容_测试编辑功能
+          - generic [ref=e518]:
+            - button "Save" [ref=e519] [cursor=pointer]:
+              - generic [ref=e520]: Save
+            - button "Cancel" [ref=e521] [cursor=pointer]:
+              - generic [ref=e522]: Cancel
+  - alert [ref=e523]:
+    - img [ref=e525]
+    - paragraph [ref=e527]: tweet not found
+  - alert [ref=e528]:
+    - img [ref=e530]
+    - paragraph [ref=e532]: Failed to update post

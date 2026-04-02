@@ -7,6 +7,19 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
+// LikeOrUnlikePost godoc
+// @Summary      Like or unlike a tweet
+// @Description  Toggle like on a tweet for the authenticated user
+// @Tags         tweets
+// @Accept       json
+// @Produce      json
+// @Security     ApiKeyAuth
+// @Param        request body dto.LikeOrUnlikePostReq true "Post ID to like/unlike"
+// @Success      200 {object} dto.MessageResponse
+// @Failure      400 {object} dto.MessageResponse
+// @Failure      401 {object} dto.MessageResponse
+// @Failure      500 {object} dto.MessageResponse
+// @Router       /tweets/action [post]
 func (h *Handler) LikeOrUnlikePost(c *gin.Context) {
 	var (
 		ctx = c.Request.Context()

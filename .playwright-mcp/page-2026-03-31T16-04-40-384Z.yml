@@ -1,0 +1,16 @@
+- generic [ref=e4]:
+  - heading "goTweets Admin" [level=2] [ref=e6]
+  - generic [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e12]:
+        - img [ref=e15]
+        - textbox "Email" [ref=e18]
+      - generic [ref=e22]:
+        - img [ref=e25]
+        - textbox "Password" [ref=e28]
+      - button "Login" [ref=e31] [cursor=pointer]:
+        - generic [ref=e32]: Login
+    - generic [ref=e33]:
+      - text: Don't have an account?
+      - link "Register now" [ref=e34] [cursor=pointer]:
+        - /url: /register

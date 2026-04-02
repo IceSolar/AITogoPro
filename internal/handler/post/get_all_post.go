@@ -7,6 +7,17 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
+// GetAllPost godoc
+// @Summary      List all tweets
+// @Description  Get a paginated list of all tweets (no auth required)
+// @Tags         tweets
+// @Accept       json
+// @Produce      json
+// @Param        page query int false "Page number" default(1)
+// @Param        limit query int false "Items per page" default(5)
+// @Success      200 {object} dto.GetAllPostsResp
+// @Failure      500 {object} dto.MessageResponse
+// @Router       /tweets/ [get]
 func (h *Handler) GetAllPost(c *gin.Context) {
 	ctx := c.Request.Context()
 

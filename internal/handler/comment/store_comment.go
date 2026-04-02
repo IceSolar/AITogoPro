@@ -7,6 +7,19 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
+// CreateComment godoc
+// @Summary      Create a comment
+// @Description  Add a comment to a tweet for the authenticated user
+// @Tags         comments
+// @Accept       json
+// @Produce      json
+// @Security     ApiKeyAuth
+// @Param        request body dto.StoreCommentReq true "Comment content"
+// @Success      201 {object} dto.MessageResponse
+// @Failure      400 {object} dto.MessageResponse
+// @Failure      401 {object} dto.MessageResponse
+// @Failure      500 {object} dto.MessageResponse
+// @Router       /comment/ [post]
 func (h *Handler) CreateComment(c *gin.Context) {
 	var (
 		ctx = c.Request.Context()
