@@ -1,0 +1,86 @@
+# --- 用户 A 创建推文 ---
+- name: test_user_A_create_tweet
+  title: 用户A创建推文
+  user: user_A
+  request:
+    title: "用户A的推文_${uuid}"
+    content: "来自用户A的内容"
+  assert:
+    status_code: 201
+    fields:
+      id: not_null
+  save:
+    key: user_A_post_id
+    field: id
+
+# --- 用户 B 创建推文 ---
+- name: test_user_B_create_tweet
+  title: 用户B创建推文
+  user: user_B
+  request:
+    title: "用户B的推文_${uuid}"
+    content: "来自用户B的内容"
+  assert:
+    status_code: 201
+    fields:
+      id: not_null
+  save:
+    key: user_B_post_id
+    field: id
+
+# --- 用户 B 尝试更新用户 A 的推文（应失败） ---
+- name: test_user_B_update_user_A_tweet
+  title: 用户B更新用户A的推文应失败
+  user: user_B
+  path_params:
+    post_id: "${cache.user_A_post_id}"
+  request:
+    title: "被篡改的标题"
+    content: "被篡改的内容"
+  assert:
+    status_code: [400, 404, 500]
+
+# --- 用户 B 尝试删除用户 A 的推文（应失败） ---
+- name: test_user_B_delete_user_A_tweet
+  title: 用户B删除用户A的推文应失败
+  user: user_B
+  path_params:
+    post_id: "${cache.user_A_post_id}"
+  assert:
+    status_code: [400, 404, 500]
+
+# --- 用户 B 点赞用户 A 的推文（应成功） ---
+- name: test_user_B_like_user_A_tweet
+  title: 用户B点赞用户A的推文
+  user: user_B
+  request:
+    post_id: "${cache.user_A_post_id}"
+  assert:
+    status_code: 200
+
+# --- 用户 A 点赞用户 B 的推文（应成功） ---
+- name: test_user_A_like_user_B_tweet
+  title: 用户A点赞用户B的推文
+  user: user_A
+  request:
+    post_id: "${cache.user_B_post_id}"
+  assert:
+    status_code: 200
+
+# --- 用户 A 删除自己的推文（应成功） ---
+- name: test_user_A_delete_own_tweet
+  title: 用户A删除自己的推文
+  user: user_A
+  path_params:
+    post_id: "${cache.user_A_post_id}"
+  assert:
+    status_code: 200
+
+# --- 用户 B 删除自己的推文（应成功） ---
+- name: test_user_B_delete_own_tweet
+  title: 用户B删除自己的推文
+  user: user_B
+  path_params:
+    post_id: "${cache.user_B_post_id}"
+  assert:
+    status_code: 200

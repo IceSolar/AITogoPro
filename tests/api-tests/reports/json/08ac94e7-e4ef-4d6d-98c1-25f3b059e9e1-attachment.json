@@ -1,0 +1,20 @@
+{
+  "request": {
+    "url": "http://localhost:8080/auth/register",
+    "method": "POST",
+    "params": null,
+    "data": null,
+    "json": {
+      "email": "test_mismatch_8afd2ddb@example.com",
+      "password": "123456",
+      "password_confirm": "654321",
+      "username": "user_bb6b491f"
+    }
+  },
+  "response": {
+    "status_code": 400,
+    "body": {
+      "message": "Key: 'RegisterRequest.PasswordConfirm' Error:Field validation for 'PasswordConfirm' failed on the 'eqfield' tag"
+    }
+  }
+}

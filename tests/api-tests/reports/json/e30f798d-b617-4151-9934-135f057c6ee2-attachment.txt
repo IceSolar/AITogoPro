@@ -1,0 +1,75 @@
+2026-03-30 21:07:00 Starting new HTTP connection (1): localhost:8080
+2026-03-30 21:07:00 http://localhost:8080 "POST /auth/register HTTP/1.1" 400 33
+2026-03-30 21:07:00 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: RegisterANewUserAPI Create a new user account with email, username and password
+🚀 <Request>
+     URL: http://localhost:8080/auth/register
+     Method: POST
+     Request Json: {'email': 'user_A_test@example.com', 'password': '123456', 'password_confirm': '123456', 'username': 'user_A_test'}
+✅ <Response>
+     Response Body: {'message': 'user already exists'}
+     Elapsed: 0.016263s
+====================================================================================================
+2026-03-30 21:07:00 Starting new HTTP connection (1): localhost:8080
+2026-03-30 21:07:00 http://localhost:8080 "POST /auth/login HTTP/1.1" 200 216
+2026-03-30 21:07:00 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: UserLoginAPI Authenticate with email and password, returns JWT and refresh token
+🚀 <Request>
+     URL: http://localhost:8080/auth/login
+     Method: POST
+     Request Json: {'email': 'user_A_test@example.com', 'password': '123456'}
+✅ <Response>
+     Response Body: {'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzQ4Nzk2MjAsImlkIjoxMywidXNlcm5hbWUiOiJ1c2VyX0FfdGVzdCJ9.z6sBsR3wreXBGEcRuarV1xI0jwrYUsCrkRHzZ3VNDSE', 'refresh_token': 'ed38f2f05b83a8301cadc21623564a6014a3'}
+     Elapsed: 0.087437s
+====================================================================================================
+2026-03-30 21:07:00 http://localhost:8080 "POST /auth/register HTTP/1.1" 400 33
+2026-03-30 21:07:00 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: RegisterANewUserAPI Create a new user account with email, username and password
+🚀 <Request>
+     URL: http://localhost:8080/auth/register
+     Method: POST
+     Request Json: {'email': 'user_B_test@example.com', 'password': '123456', 'password_confirm': '123456', 'username': 'user_B_test'}
+✅ <Response>
+     Response Body: {'message': 'user already exists'}
+     Elapsed: 0.005376s
+====================================================================================================
+2026-03-30 21:07:00 Starting new HTTP connection (1): localhost:8080
+2026-03-30 21:07:00 http://localhost:8080 "POST /auth/login HTTP/1.1" 200 216
+2026-03-30 21:07:00 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: UserLoginAPI Authenticate with email and password, returns JWT and refresh token
+🚀 <Request>
+     URL: http://localhost:8080/auth/login
+     Method: POST
+     Request Json: {'email': 'user_B_test@example.com', 'password': '123456'}
+✅ <Response>
+     Response Body: {'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzQ4Nzk2MjAsImlkIjoxNCwidXNlcm5hbWUiOiJ1c2VyX0JfdGVzdCJ9.Nn3-Fos_fyvzwkiZqKBp6WinSu_mZ52iSLROS9Rm6h0', 'refresh_token': '4d738ad93d3d6e512efd824452de6dbbccf3'}
+     Elapsed: 0.091261s
+====================================================================================================
+2026-03-30 21:07:01 http://localhost:8080 "POST /auth/register HTTP/1.1" 201 9
+2026-03-30 21:07:01 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: RegisterANewUserAPI Create a new user account with email, username and password
+🚀 <Request>
+     URL: http://localhost:8080/auth/register
+     Method: POST
+     Request Json: {'email': 'test_register_5cd95c31@example.com', 'password': '123456', 'password_confirm': '123456', 'username': 'user_b1af628b'}
+✅ <Response>
+     Response Body: {'id': 20}
+     Elapsed: 0.287354s
+====================================================================================================
+2026-03-30 21:07:01 http://localhost:8080 "POST /auth/register HTTP/1.1" 400 125
+2026-03-30 21:07:01 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: RegisterANewUserAPI Create a new user account with email, username and password
+🚀 <Request>
+     URL: http://localhost:8080/auth/register
+     Method: POST
+     Request Json: {'email': 'test_mismatch_8afd2ddb@example.com', 'password': '123456', 'password_confirm': '654321', 'username': 'user_bb6b491f'}
+✅ <Response>
+     Response Body: {'message': "Key: 'RegisterRequest.PasswordConfirm' Error:Field validation for 'PasswordConfirm' failed on the 'eqfield' tag"}
+     Elapsed: 0.00209s
+====================================================================================================

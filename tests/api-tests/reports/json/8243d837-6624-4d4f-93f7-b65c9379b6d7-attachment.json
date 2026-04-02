@@ -1,0 +1,15 @@
+{
+  "request": {
+    "url": "http://localhost:8080/tweets/999999/detail",
+    "method": "GET",
+    "params": null,
+    "data": null,
+    "json": null
+  },
+  "response": {
+    "status_code": 500,
+    "body": {
+      "message": "sql: no rows in result set"
+    }
+  }
+}

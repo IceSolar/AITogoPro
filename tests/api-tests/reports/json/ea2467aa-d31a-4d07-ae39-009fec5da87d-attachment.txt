@@ -1,0 +1,24 @@
+2026-03-30 21:07:01 http://localhost:8080 "POST /comment/action HTTP/1.1" 200 41
+2026-03-30 21:07:01 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: LikeOrUnlikeACommentAPI Toggle like on a comment for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/comment/action
+     Method: POST
+     Request Json: {'comment_id': 1}
+✅ <Response>
+     Response Body: {'message': 'success LikeOrUnlikeComment'}
+     Elapsed: 0.076505s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "POST /comment/action HTTP/1.1" 200 41
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: LikeOrUnlikeACommentAPI Toggle like on a comment for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/comment/action
+     Method: POST
+     Request Json: {'comment_id': 1}
+✅ <Response>
+     Response Body: {'message': 'success LikeOrUnlikeComment'}
+     Elapsed: 0.289374s
+====================================================================================================

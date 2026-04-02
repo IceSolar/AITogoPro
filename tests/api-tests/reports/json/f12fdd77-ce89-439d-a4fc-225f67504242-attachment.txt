@@ -1,0 +1,24 @@
+2026-03-30 21:07:01 http://localhost:8080 "POST /comment/ HTTP/1.1" 201 29
+2026-03-30 21:07:01 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: CreateACommentAPI Add a comment to a tweet for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/comment/
+     Method: POST
+     Request Json: {'content': '这是一条测试评论', 'post_id': 25}
+✅ <Response>
+     Response Body: {'message': 'comment created'}
+     Elapsed: 0.075966s
+====================================================================================================
+2026-03-30 21:07:01 http://localhost:8080 "POST /comment/ HTTP/1.1" 400 110
+2026-03-30 21:07:01 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: CreateACommentAPI Add a comment to a tweet for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/comment/
+     Method: POST
+     Request Json: {'content': '', 'post_id': 25}
+✅ <Response>
+     Response Body: {'message': "Key: 'StoreCommentReq.Content' Error:Field validation for 'Content' failed on the 'required' tag"}
+     Elapsed: 0.001242s
+====================================================================================================

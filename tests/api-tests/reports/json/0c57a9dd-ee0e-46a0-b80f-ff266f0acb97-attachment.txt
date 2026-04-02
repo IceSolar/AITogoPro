@@ -1,0 +1,11 @@
+2026-03-30 21:07:03 http://localhost:8080 "DELETE /tweets/59/delete HTTP/1.1" 200 39
+2026-03-30 21:07:03 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: DeleteATweetAPI Soft-delete a tweet/post owned by the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/59/delete
+     Method: DELETE
+✅ <Response>
+     Response Body: {'message': 'successfully delete tweet'}
+     Elapsed: 0.108486s
+====================================================================================================

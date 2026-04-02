@@ -1,0 +1,29 @@
+- name: test_create_comment
+  title: 创建评论成功
+  request:
+    post_id: 25
+    content: "这是一条测试评论"
+  assert:
+    status_code: 201
+
+- name: test_create_comment_missing_content
+  title: 缺少 content 应返回 400
+  request:
+    post_id: 25
+    content: ""
+  assert:
+    status_code: 400
+
+- name: test_like_comment
+  title: 点赞评论
+  request:
+    comment_id: 1
+  assert:
+    status_code: 200
+
+- name: test_unlike_comment
+  title: 取消点赞评论
+  request:
+    comment_id: 1
+  assert:
+    status_code: 200

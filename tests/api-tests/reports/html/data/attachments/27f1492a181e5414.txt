@@ -1,0 +1,93 @@
+2026-03-30 21:07:02 http://localhost:8080 "POST /tweets/ HTTP/1.1" 201 9
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: CreateANewTweetAPI Create a new tweet/post for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/
+     Method: POST
+     Request Json: {'content': '来自用户A的内容', 'title': '用户A的推文_b48ce32f'}
+✅ <Response>
+     Response Body: {'id': 57}
+     Elapsed: 0.05889s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "POST /tweets/ HTTP/1.1" 201 9
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: CreateANewTweetAPI Create a new tweet/post for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/
+     Method: POST
+     Request Json: {'content': '来自用户B的内容', 'title': '用户B的推文_78c73c6a'}
+✅ <Response>
+     Response Body: {'id': 58}
+     Elapsed: 0.06034s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "PUT /tweets/57/update HTTP/1.1" 404 29
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: UpdateATweetAPI Update an existing tweet/post owned by the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/57/update
+     Method: PUT
+     Request Json: {'content': '被篡改的内容', 'title': '被篡改的标题'}
+✅ <Response>
+     Response Body: {'message': 'tweet not found'}
+     Elapsed: 0.007013s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "DELETE /tweets/57/delete HTTP/1.1" 404 29
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: DeleteATweetAPI Soft-delete a tweet/post owned by the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/57/delete
+     Method: DELETE
+✅ <Response>
+     Response Body: {'message': 'tweet not found'}
+     Elapsed: 0.007333s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "POST /tweets/action HTTP/1.1" 200 38
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: LikeOrUnlikeATweetAPI Toggle like on a tweet for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/action
+     Method: POST
+     Request Json: {'post_id': 57}
+✅ <Response>
+     Response Body: {'message': 'success LikeOrUnlikePost'}
+     Elapsed: 0.12917s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "POST /tweets/action HTTP/1.1" 200 38
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: LikeOrUnlikeATweetAPI Toggle like on a tweet for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/action
+     Method: POST
+     Request Json: {'post_id': 58}
+✅ <Response>
+     Response Body: {'message': 'success LikeOrUnlikePost'}
+     Elapsed: 0.087082s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "DELETE /tweets/57/delete HTTP/1.1" 200 39
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: DeleteATweetAPI Soft-delete a tweet/post owned by the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/57/delete
+     Method: DELETE
+✅ <Response>
+     Response Body: {'message': 'successfully delete tweet'}
+     Elapsed: 0.068761s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "DELETE /tweets/58/delete HTTP/1.1" 200 39
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: DeleteATweetAPI Soft-delete a tweet/post owned by the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/58/delete
+     Method: DELETE
+✅ <Response>
+     Response Body: {'message': 'successfully delete tweet'}
+     Elapsed: 0.051054s
+====================================================================================================

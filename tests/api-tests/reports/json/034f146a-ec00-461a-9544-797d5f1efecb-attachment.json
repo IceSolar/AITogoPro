@@ -1,0 +1,19 @@
+{
+  "request": {
+    "url": "http://localhost:8080/auth/login",
+    "method": "POST",
+    "params": null,
+    "data": null,
+    "json": {
+      "email": "user_B_test@example.com",
+      "password": "123456"
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzQ4Nzk2MjAsImlkIjoxNCwidXNlcm5hbWUiOiJ1c2VyX0JfdGVzdCJ9.Nn3-Fos_fyvzwkiZqKBp6WinSu_mZ52iSLROS9Rm6h0",
+      "refresh_token": "4d738ad93d3d6e512efd824452de6dbbccf3"
+    }
+  }
+}

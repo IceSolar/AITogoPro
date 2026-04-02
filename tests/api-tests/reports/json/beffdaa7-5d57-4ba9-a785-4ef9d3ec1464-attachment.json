@@ -1,0 +1,17 @@
+{
+  "request": {
+    "url": "http://localhost:8080/comment/action",
+    "method": "POST",
+    "params": null,
+    "data": null,
+    "json": {
+      "comment_id": 1
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "message": "success LikeOrUnlikeComment"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "request": {
+    "url": "http://localhost:8080/tweets/58/delete",
+    "method": "DELETE",
+    "params": null,
+    "data": null,
+    "json": null
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "message": "successfully delete tweet"
+    }
+  }
+}

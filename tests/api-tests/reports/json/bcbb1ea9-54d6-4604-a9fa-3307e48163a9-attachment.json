@@ -1,0 +1,18 @@
+{
+  "request": {
+    "url": "http://localhost:8080/tweets/59/update",
+    "method": "PUT",
+    "params": null,
+    "data": null,
+    "json": {
+      "content": "更新后的内容",
+      "title": "更新后的标题"
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "id": 59
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "request": {
+    "url": "http://localhost:8080/comment/",
+    "method": "POST",
+    "params": null,
+    "data": null,
+    "json": {
+      "content": "",
+      "post_id": 25
+    }
+  },
+  "response": {
+    "status_code": 400,
+    "body": {
+      "message": "Key: 'StoreCommentReq.Content' Error:Field validation for 'Content' failed on the 'required' tag"
+    }
+  }
+}

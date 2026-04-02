@@ -1,0 +1,24 @@
+2026-03-30 21:07:02 http://localhost:8080 "POST /tweets/ HTTP/1.1" 201 9
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: CreateANewTweetAPI Create a new tweet/post for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/
+     Method: POST
+     Request Json: {'content': '这是一条测试推文内容', 'title': '测试标题_71eb2e24'}
+✅ <Response>
+     Response Body: {'id': 59}
+     Elapsed: 0.059502s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "POST /tweets/ HTTP/1.1" 400 116
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: CreateANewTweetAPI Create a new tweet/post for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/
+     Method: POST
+     Request Json: {'content': '', 'title': '只有标题'}
+✅ <Response>
+     Response Body: {'message': "Key: 'CreateOrUpdatePostReq.Content' Error:Field validation for 'Content' failed on the 'required' tag"}
+     Elapsed: 0.001447s
+====================================================================================================

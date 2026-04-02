@@ -14,3 +14,9 @@ logs/
 
 # 配置文件（含敏感信息）
 config/config.yaml
+
+# Python test project
+tests/api-tests/.venv/
+tests/api-tests/.aomaker
+tests/api-tests/__pycache__/
+*.pyc

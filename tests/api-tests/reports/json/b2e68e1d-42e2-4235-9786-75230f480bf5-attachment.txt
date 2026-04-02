@@ -1,0 +1,22 @@
+2026-03-30 21:07:02 http://localhost:8080 "GET /tweets/59/detail HTTP/1.1" 200 213
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: GetTweetDetailAPI Get a single tweet with its comments (no auth required)
+🚀 <Request>
+     URL: http://localhost:8080/tweets/59/detail
+     Method: GET
+✅ <Response>
+     Response Body: {'id': 59, 'username': 'lio2', 'title': '测试标题_71eb2e24', 'content': '这是一条测试推文内容', 'like_count': 0, 'comments': [], 'created_at': '2026-03-30T21:07:03+08:00', 'updated_at': '2026-03-30T21:07:03+08:00'}
+     Elapsed: 0.009241s
+====================================================================================================
+2026-03-30 21:07:02 http://localhost:8080 "GET /tweets/999999/detail HTTP/1.1" 500 40
+2026-03-30 21:07:02 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: GetTweetDetailAPI Get a single tweet with its comments (no auth required)
+🚀 <Request>
+     URL: http://localhost:8080/tweets/999999/detail
+     Method: GET
+✅ <Response>
+     Response Body: {'message': 'sql: no rows in result set'}
+     Elapsed: 0.00533s
+====================================================================================================

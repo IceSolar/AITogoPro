@@ -1,0 +1,18 @@
+{
+  "request": {
+    "url": "http://localhost:8080/tweets/",
+    "method": "POST",
+    "params": null,
+    "data": null,
+    "json": {
+      "content": "这是一条测试推文内容",
+      "title": "测试标题_71eb2e24"
+    }
+  },
+  "response": {
+    "status_code": 201,
+    "body": {
+      "id": 59
+    }
+  }
+}

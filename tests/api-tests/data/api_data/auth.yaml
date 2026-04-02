@@ -1,0 +1,51 @@
+# --- 注册 ---
+- name: test_register_success
+  title: 注册成功
+  request:
+    email: "test_register_${uuid}@example.com"
+    username: "user_${uuid}"
+    password: "123456"
+    password_confirm: "123456"
+  assert:
+    status_code: 201
+    fields:
+      id: not_null
+
+- name: test_register_password_mismatch
+  title: 密码不一致应失败
+  request:
+    email: "test_mismatch_${uuid}@example.com"
+    username: "user_${uuid}"
+    password: "123456"
+    password_confirm: "654321"
+  assert:
+    status_code: 400
+
+# --- 登录 ---
+- name: test_login_success
+  title: 登录成功返回 token
+  request:
+    email: "test@example.com"
+    password: "123456"
+  assert:
+    status_code: 200
+    fields:
+      token: not_null
+      refresh_token: not_null
+    token_min_length: 20
+
+- name: test_login_wrong_password
+  title: 密码错误应返回错误
+  request:
+    email: "test@example.com"
+    password: "wrong_password"
+  assert:
+    status_code: [401, 404]
+
+- name: test_login_wrong_email
+  title: 邮箱不存在应返回错误
+  request:
+    email: "nonexistent@example.com"
+    password: "123456"
+  assert:
+    status_code: [401, 404]

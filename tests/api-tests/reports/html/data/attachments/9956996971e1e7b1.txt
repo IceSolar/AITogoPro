@@ -1,0 +1,12 @@
+2026-03-30 21:07:03 http://localhost:8080 "POST /tweets/action HTTP/1.1" 200 38
+2026-03-30 21:07:03 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: LikeOrUnlikeATweetAPI Toggle like on a tweet for the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/action
+     Method: POST
+     Request Json: {'post_id': 59}
+✅ <Response>
+     Response Body: {'message': 'success LikeOrUnlikePost'}
+     Elapsed: 0.067866s
+====================================================================================================

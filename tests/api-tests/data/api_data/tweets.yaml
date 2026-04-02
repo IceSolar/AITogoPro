@@ -1,0 +1,94 @@
+- name: test_create_tweet
+  title: 创建推文成功
+  request:
+    title: "测试标题_${uuid}"
+    content: "这是一条测试推文内容"
+  assert:
+    status_code: 201
+    fields:
+      id: not_null
+  save:
+    key: test_post_id
+    field: id
+
+- name: test_create_tweet_missing_content
+  title: 缺少 content 应返回 400
+  request:
+    title: "只有标题"
+    content: ""
+  assert:
+    status_code: 400
+
+- name: test_list_tweets_default
+  title: 默认分页获取推文列表
+  request: {}
+  assert:
+    status_code: 200
+    fields:
+      data: not_null
+      current_page: 1
+      limit: 5
+
+- name: test_list_tweets_pagination
+  title: 自定义分页参数
+  request:
+    page: 1
+    limit: 2
+  assert:
+    status_code: 200
+    fields:
+      limit: 2
+
+- name: test_get_tweet_detail
+  title: 获取推文详情
+  path_params:
+    post_id: "${cache.test_post_id}"
+  assert:
+    status_code: 200
+    fields:
+      title: not_null
+      content: not_null
+      username: not_null
+
+- name: test_get_tweet_detail_not_found
+  title: 不存在的推文应返回错误
+  path_params:
+    post_id: 999999
+  assert:
+    status_code: [404, 500]
+
+- name: test_update_tweet
+  title: 更新推文成功
+  path_params:
+    post_id: "${cache.test_post_id}"
+  request:
+    title: "更新后的标题"
+    content: "更新后的内容"
+  assert:
+    status_code: 200
+
+- name: test_update_nonexistent_tweet
+  title: 更新不存在的推文应返回错误
+  path_params:
+    post_id: 999999
+  request:
+    title: "更新标题"
+    content: "更新内容"
+  assert:
+    status_code: [400, 404, 500]
+
+- name: test_like_tweet
+  title: 点赞推文
+  request:
+    post_id: "${cache.test_post_id}"
+  assert:
+    status_code: 200
+
+- name: test_delete_tweet
+  title: 删除推文成功
+  path_params:
+    post_id: "${cache.test_post_id}"
+  assert:
+    status_code: 200
+    fields:
+      message: contains:delete

@@ -1,0 +1,24 @@
+2026-03-30 21:07:03 http://localhost:8080 "PUT /tweets/59/update HTTP/1.1" 200 9
+2026-03-30 21:07:03 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: UpdateATweetAPI Update an existing tweet/post owned by the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/59/update
+     Method: PUT
+     Request Json: {'content': '更新后的内容', 'title': '更新后的标题'}
+✅ <Response>
+     Response Body: {'id': 59}
+     Elapsed: 0.125654s
+====================================================================================================
+2026-03-30 21:07:03 http://localhost:8080 "PUT /tweets/999999/update HTTP/1.1" 500 40
+2026-03-30 21:07:03 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: UpdateATweetAPI Update an existing tweet/post owned by the authenticated user
+🚀 <Request>
+     URL: http://localhost:8080/tweets/999999/update
+     Method: PUT
+     Request Json: {'content': '更新内容', 'title': '更新标题'}
+✅ <Response>
+     Response Body: {'message': 'sql: no rows in result set'}
+     Elapsed: 0.010035s
+====================================================================================================

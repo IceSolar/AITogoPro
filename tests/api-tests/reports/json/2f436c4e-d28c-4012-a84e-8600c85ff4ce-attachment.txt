@@ -1,0 +1,36 @@
+2026-03-30 21:07:01 http://localhost:8080 "POST /auth/login HTTP/1.1" 200 211
+2026-03-30 21:07:01 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: UserLoginAPI Authenticate with email and password, returns JWT and refresh token
+🚀 <Request>
+     URL: http://localhost:8080/auth/login
+     Method: POST
+     Request Json: {'email': 'test@example.com', 'password': '123456'}
+✅ <Response>
+     Response Body: {'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzQ4Nzk2MjEsImlkIjo4LCJ1c2VybmFtZSI6InRlc3R1c2VyIn0.oz5h716aRBRuF5s_l8zt1b654PfEjZWcMWE5IhmX26U', 'refresh_token': '3f97f8b93adc98b5eaa56d49ca52d29822f0'}
+     Elapsed: 0.090555s
+====================================================================================================
+2026-03-30 21:07:01 http://localhost:8080 "POST /auth/login HTTP/1.1" 404 37
+2026-03-30 21:07:01 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: UserLoginAPI Authenticate with email and password, returns JWT and refresh token
+🚀 <Request>
+     URL: http://localhost:8080/auth/login
+     Method: POST
+     Request Json: {'email': 'test@example.com', 'password': 'wrong_password'}
+✅ <Response>
+     Response Body: {'message': 'wrong email or password'}
+     Elapsed: 0.084175s
+====================================================================================================
+2026-03-30 21:07:01 http://localhost:8080 "POST /auth/login HTTP/1.1" 404 37
+2026-03-30 21:07:01 [logging_middleware._process_log_outputs:143]-[INFO]:
+====================================================================================================
+🅰️ <API>: UserLoginAPI Authenticate with email and password, returns JWT and refresh token
+🚀 <Request>
+     URL: http://localhost:8080/auth/login
+     Method: POST
+     Request Json: {'email': 'nonexistent@example.com', 'password': '123456'}
+✅ <Response>
+     Response Body: {'message': 'wrong email or password'}
+     Elapsed: 0.007652s
+====================================================================================================

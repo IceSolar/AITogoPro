@@ -1,0 +1,17 @@
+{
+  "request": {
+    "url": "http://localhost:8080/tweets/action",
+    "method": "POST",
+    "params": null,
+    "data": null,
+    "json": {
+      "post_id": 57
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "message": "success LikeOrUnlikePost"
+    }
+  }
+}

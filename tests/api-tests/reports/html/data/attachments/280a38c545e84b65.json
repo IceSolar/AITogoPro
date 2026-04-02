@@ -1,0 +1,18 @@
+{
+  "request": {
+    "url": "http://localhost:8080/tweets/",
+    "method": "POST",
+    "params": null,
+    "data": null,
+    "json": {
+      "content": "",
+      "title": "只有标题"
+    }
+  },
+  "response": {
+    "status_code": 400,
+    "body": {
+      "message": "Key: 'CreateOrUpdatePostReq.Content' Error:Field validation for 'Content' failed on the 'required' tag"
+    }
+  }
+}
