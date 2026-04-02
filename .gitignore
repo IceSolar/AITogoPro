@@ -20,3 +20,7 @@ tests/api-tests/.venv/
 tests/api-tests/.aomaker
 tests/api-tests/__pycache__/
 *.pyc
+
+# Frontend admin
+frontedAdmin/node_modules/
+frontedAdmin/dist/
